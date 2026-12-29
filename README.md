@@ -19,16 +19,10 @@
 - Interested in AI, LLMs and AI-powered software development.
 - Building software solutions and exploring new technologies.
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=hakpurum&show_icons=true&theme=default" alt="GitHub Stats" />
-</p>
-
 ### 🛠️ Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,sqlserver,flutter,dart,js,html,css,git,github,vscode" alt="Technologies and Tools" />
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,sqlserver,flutter,dart,js,html,css,git,github,vscode,redis,docker,postman" alt="Technologies and Tools" />
 </p>
 
 ---
