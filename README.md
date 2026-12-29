@@ -22,7 +22,7 @@
 ### 🛠️ Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,sqlserver,flutter,dart,js,html,css,git,github,vscode,redis,docker,postman" alt="Technologies and Tools" />
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,sqlite,flutter,dart,js,html,css,git,github,vscode,redis,docker,postman" alt="Technologies and Tools" />
 </p>
 
 ---
