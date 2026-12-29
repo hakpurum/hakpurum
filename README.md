@@ -22,8 +22,7 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=hakpurum&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hakpurum&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=hakpurum&show_icons=true&theme=default" alt="GitHub Stats" />
 </p>
 
 ### 🛠️ Technologies & Tools
